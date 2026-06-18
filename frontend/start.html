@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How to Play – Zero-Touch RPS</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+
+    <style>
+        body {
+            margin: 0;
+            font-family: "Poppins", sans-serif;
+            background:
+                linear-gradient(135deg, rgba(53, 19, 87, 0.85), rgba(139, 34, 153, 0.85));
+            height: 100vh;
+            color: #ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .box {
+            background: rgba(255, 255, 255, 0.15);
+            padding: 40px;
+            border-radius: 22px;
+            text-align: center;
+            backdrop-filter: blur(10px);
+            width: 90%;
+            max-width: 600px;
+            box-shadow: 0 12px 30px rgba(0, 0, 0, 0.4);
+        }
+
+        h1 {
+            font-size: 32px;
+            margin-bottom: 12px;
+            font-weight: 700;
+        }
+
+        .step {
+            margin: 14px 0;
+            font-size: 17px;
+            background: rgba(255, 255, 255, 0.12);
+            padding: 12px;
+            border-radius: 14px;
+        }
+
+        .start-btn {
+            margin-top: 26px;
+            background: #ffffff;
+            color: #203a43;
+            border: none;
+            padding: 14px 30px;
+            font-size: 18px;
+            font-weight: 600;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: 0.3s ease;
+        }
+
+        .start-btn:hover {
+            transform: scale(1.08);
+            background: #f2f2f2;
+        }
+
+        @media (max-width: 480px) {
+            h1 { font-size: 26px; }
+            .step { font-size: 15px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="box">
+        <h1>How to Play</h1>
+
+        <div class="step">🖐 Stand in front of your camera</div>
+        <div class="step">✊ Show <b>Rock</b>, <b>Paper</b>, or <b>Scissors</b></div>
+        <div class="step">🤖 Click “Start Round” to let AI detect your gesture</div>
+        <div class="step">🏆 Play 5 rounds and see your score on the scoreboard</div>
+
+        <button class="start-btn" onclick="window.location.href='game.html'">
+            Start Playing
+        </button>
+    </div>
+
+</body>
+</html>
